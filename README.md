@@ -1,63 +1,73 @@
-# Hi, I'm Roshini Devi
+<!-- Cyberpunk profile README -->
+<div align="center">
 
-### B.Tech Artificial Intelligence and Data Science Student
+<img src="assets/cyber-banner.svg" width="100%" alt="Neon cyberpunk banner">
 
-I am an AI & Data Science student interested in building practical technology solutions through **Python, data analysis, machine learning, and problem-solving**. I enjoy learning new tools, exploring real-world applications, and collaborating on projects.
+### AI & Data Science Student | Cybersecurity Enthusiast
+
+*Building practical ideas with code, data and curiosity.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-sroshini2602--dotcom-171321?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sroshini2602-dotcom)
+
+</div>
 
 ---
 
 ## About Me
 
-- 🎓 Pursuing **B.Tech in Artificial Intelligence and Data Science** at **KGiSL Institute of Technology**
-- 💡 Interested in **Artificial Intelligence, Machine Learning, Data Analytics, and Cybersecurity**
-- 🌱 Currently strengthening my programming, analytical, and software development skills
-- 🤝 Interested in collaborative projects, hackathons, and learning opportunities
+- 🎓 B.Tech Artificial Intelligence and Data Science student at **KGiSL Institute of Technology**
+- 🧠 Interested in **Artificial Intelligence, Machine Learning, Data Analytics and Cybersecurity**
+- 💻 Exploring Python, programming fundamentals and real-world software applications
+- 🌱 Learning by building projects, participating in hackathons and solving problems
 
-## Technical Skills
+## Tech Stack
 
-**Programming**
-- Python
-- Java
-- C / C++
+<div align="center">
 
-**Data & AI**
-- NumPy
-- Pandas
-- Data Analysis
-- Machine Learning fundamentals
+![Python](https://img.shields.io/badge/Python-6A3FA0?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-9B356B?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-573A91?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-8B315F?style=for-the-badge&logo=cplusplus&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-7542A6?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-AE3F78?style=for-the-badge&logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-9B334F?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-6846A5?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-9B6B27?style=for-the-badge&logo=googlecolab&logoColor=white)
 
-**Tools**
-- Git and GitHub
-- Jupyter Notebook
-- Google Colab
-- VS Code
+</div>
 
 ## Projects & Achievements
 
 | Project / Achievement | Recognition |
-| --- | --- |
-| Sign Language Translator | First Prize – Physics Project Expo |
-| Carbon Absorber | Second Prize – Inter-College Symposium |
-| Chameleon Adaptive AI Negotiator Agent | Top 25 – Team Technologia C3 Hackathon 2025 |
-| Smart Waste Segregation System | Exploring sensor-based waste classification and Python integration |
+|---|---|
+| Sign Language Translator | 🥇 First Prize — Physics Project Expo |
+| Carbon Absorber | 🥈 Second Prize — Inter-College Symposium |
+| Chameleon Adaptive AI Negotiator Agent | Top 25 — Team Technologia C3 Hackathon 2025 |
+| Smart Waste Segregation System | Sensor-based waste classification project |
 
-## Currently Learning
+## Currently Exploring
 
-- Python for data analysis and problem-solving
-- Machine Learning concepts and applications
-- Cybersecurity fundamentals
-- Building and documenting practical projects
+- Python programming and problem-solving
+- Data analysis with NumPy and Pandas
+- Machine Learning fundamentals
+- Cybersecurity concepts
+- Building and documenting useful projects
 
-## GitHub Activity
+## GitHub Statistics
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sroshini2602-dotcom&show_icons=true&hide_border=true)](https://github.com/sroshini2602-dotcom)
+<div align="center">
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sroshini2602-dotcom&layout=compact&hide_border=true)](https://github.com/sroshini2602-dotcom)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sroshini2602-dotcom&show_icons=true&hide_border=true&bg_color=0d0815&title_color=ff65bd&text_color=e8d9f5&icon_color=d6a5ff" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sroshini2602-dotcom&layout=compact&hide_border=true&bg_color=0d0815&title_color=ff65bd&text_color=e8d9f5" alt="Top languages">
 
----
+</div>
 
-### Connect
+## Connect
 
-- GitHub: [@sroshini2602-dotcom](https://github.com/sroshini2602-dotcom)
+<div align="center">
 
-*Always learning. Always building.*
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-171321?style=for-the-badge&logo=github)](https://github.com/sroshini2602-dotcom)
+
+**Always learning. Always building.**
+
+</div>
